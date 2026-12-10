@@ -15,3 +15,12 @@ et change de couleur au fil du scroll, puis se démultiplie en fin de page (visi
 ## À personnaliser
 - E-mail de contact : `contact@weblocalagency.com` dans `index.html` (placeholder)
 - Palette : variables CSS en haut de `assets/style.css`
+
+## Mise en ligne sur weblocalagency.com
+Le dossier `weblocal-site/` est un site statique : il se dépose tel quel sur n'importe quel hébergement statique
+(Netlify, Vercel, Cloudflare Pages, GitHub Pages, OVH…). Une fois déployé :
+1. Dans l'hébergeur, ajouter le domaine `www.weblocalagency.com` (et `weblocalagency.com` en redirection vers `www`).
+2. Chez le registrar du domaine, modifier les enregistrements DNS comme indiqué par l'hébergeur
+   (en général : `CNAME www → <votre-site>.<hébergeur>` et `A`/`ALIAS` pour le domaine nu).
+3. Ne pas toucher aux enregistrements `MX` (ils font fonctionner l'e-mail contact@weblocalagency.com).
+URL canonique, `sitemap.xml` et `robots.txt` pointent déjà vers https://www.weblocalagency.com/.

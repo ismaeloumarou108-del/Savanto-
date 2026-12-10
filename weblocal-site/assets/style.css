@@ -100,11 +100,21 @@ em.hl{background:var(--irid);background-size:220% 100%;-webkit-background-clip:t
 .ring{position:absolute;left:1.8rem;top:50%;width:5.2rem;height:5.2rem;margin-top:-2.6rem;fill:none;stroke:var(--blue-hi);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:.1 5.1;animation:spin 24s linear infinite;filter:drop-shadow(0 0 5px var(--blue-hi))}
 @keyframes spin{to{transform:rotate(360deg)}}
 
+/* LIENS RÉSEAUX */
+.soc{display:inline-flex;align-items:center;gap:.6rem;padding:.65rem 1.1rem;border:1px solid var(--line);border-radius:999px;background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--text);font-weight:400;font-size:.95rem;min-height:44px;transition:border-color .4s,background .4s,transform .5s var(--ease),box-shadow .5s}
+.soc svg{color:var(--cyan);flex:none}
+.soc:hover{border-color:rgba(157,176,255,.65);background:rgba(130,155,255,.18);transform:translateY(-2px);box-shadow:0 12px 40px -14px rgba(76,107,255,.9)}
+.soc--min{padding:.45rem .9rem;font-size:.85rem;min-height:40px}
+.social__follow,.cta__social{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;padding:0 var(--gut);margin-top:3rem}
+.cta__social{padding:0;margin-top:1.6rem}
+.social__label{font-family:var(--dot);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin-right:.4rem}
+.foot__soc{display:flex;gap:.6rem;flex-wrap:wrap}
+
 /* RÉSEAUX */
 .social{position:relative;min-height:135svh;padding:clamp(6rem,12vw,10rem) 0 4rem;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:radial-gradient(55% 40% at 50% 58%,rgba(27,59,255,.5),transparent 72%),var(--bg)}
 .social .col{max-width:min(100%,40rem)}
 .social .lead{margin-top:1.6rem;color:var(--muted)}
-.social__tags{display:flex;gap:.7rem;flex-wrap:wrap;padding:0 var(--gut);margin-top:6rem}
+.social__tags{display:flex;gap:.7rem;flex-wrap:wrap;padding:0 var(--gut);margin-top:1.4rem}
 .social__tags li{border:1px solid var(--line);border-radius:999px;padding:.6rem 1.2rem;font-size:.92rem;font-weight:400;color:var(--ice);background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 
 /* MANIFESTE */

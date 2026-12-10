@@ -173,7 +173,7 @@ function initScene() {
     items.forEach((it) => {
       for (let k = 0; k < 40; k++) {
         it.fx = (rnd() * 2 - 1) * 1.05; it.fy = (rnd() * 2 - 1) * 0.8 + 0.1;
-        const clearText = narrow ? (it.fy > 0.55) : (it.fx > 0.2 || it.fy > 0.82);
+        const clearText = narrow ? (it.fy > 0.64) : (it.fx > 0.2 || it.fy > 0.82);
         if (clearText) break;
       }
     });
@@ -196,7 +196,7 @@ function initScene() {
       services: { fx: 0.72,  fy: 0.82, s: 0.0,  col: 0, sw: 0, ui: 0 },
       manifesto:{ fx: 0.55,  fy: 0.18,  s: 0.7,  col: 1, sw: 0, ui: 0 },
       method:   { fx: -0.72, fy: 0.82, s: 0.0,  col: 0, sw: 0, ui: 0 },
-      cta:      { fx: 0.0,   fy: 0.46, s: 0.62, col: 1, sw: 1, ui: 0 },
+      cta:      { fx: 0.0,   fy: 0.64, s: 0.0, col: 1, sw: 0, ui: 0 },
     },
   };
 
@@ -290,7 +290,7 @@ function initScene() {
     for (let i = 0; i < N; i++) {
       const it = items[i];
       const local = smooth(clamp01((vis - it.delay * 0.6) / 0.5));
-      const s = it.s * local * 1.6;
+      const s = it.s * local * 1.6 * (mobile ? 0.7 : 1);
       tmp.position.set(it.fx * halfW, it.fy * halfH + Math.sin(t * 1.1 + it.ph) * 0.12 * (reduce ? 0 : 1), it.z);
       tmp.rotation.set(0.15, it.ry + (reduce ? 0 : t * 0.4) + spin * 0.5, 0.12 * Math.sin(it.ph));
       tmp.scale.setScalar(Math.max(s, 0.0001));
